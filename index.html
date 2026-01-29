@@ -1,12 +1,117 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WhatsApp-Clone</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <h1>WhatsApp-Clone</h1>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <title>WhatsApp Mobile Clone</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="top-bar">
+        <h1>WhatsApp</h1>
+        <div class="top-icons">
+          <i class="fa-solid fa-camera"></i>
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <i class="fa-solid fa-ellipsis-vertical"></i>
+        </div>
+      </header>
+
+      <nav class="tabs">
+        <span><i class="fa-solid fa-user-group"></i></span>
+        <div class="flex active">
+            <span class="">Chats</span>
+            <span class="badge white">8</span>
+        </div>
+        
+        <span>Updates</span>
+        <span>Calls</span>
+      </nav>
+
+      <section class="chat-list">
+        <div class="chat active-chat">
+          <img src="https://i.pravatar.cc/60?img=1" />
+          <div class="chat-text">
+            <div class="chat-top">
+              <h4>MUhammad Ali</h4>
+            </div>
+            <p>Bhai Assigment Compelet hogaya?</p>
+          </div>
+          <div class="chat-meta">
+            <span class="green">9:28 AM</span>
+            <i class="fa-solid fa-thumbtack pin"></i>
+          </div>
+        </div>
+
+        <div class="chat">
+          <img src="https://i.pravatar.cc/60?img=2" />
+          <div class="chat-text">
+            <div class="chat-top">
+              <h4>Usaid Mustafa</h4>
+            </div>
+            <p><i class="fa-solid fa-video"></i> Video</p>
+          </div>
+          <div class="chat-meta">
+            <span class="green">11:05 AM</span>
+            <span class="badge">1</span>
+          </div>
+        </div>
+
+        <div class="chat">
+          <img src="https://i.pravatar.cc/60?img=3" />
+          <div class="chat-text">
+            <div class="chat-top">
+              <h4>Nabeel (Dost)</h4>
+            </div>
+            <p><i class="fa-solid fa-check-double blue"></i> Dinner soon?</p>
+          </div>
+          <div class="chat-meta">
+            <span class="green">8:45 PM</span>
+            <span class="badge">3</span>
+          </div>
+        </div>
+
+        <div class="chat">
+          <img src="https://i.pravatar.cc/60?img=4" />
+          <div class="chat-text">
+            <div class="chat-top">
+              <h4>Umair KZ</h4>
+            </div>
+            <p><i class="fa-regular fa-image"></i> GIF</p>
+          </div>
+          <div class="chat-meta">
+            <span class="green">1:45 AM</span>
+            <span class="badge">4</span>
+          </div>
+        </div>
+
+        <div class="chat">
+          <img src="https://i.pravatar.cc/60?img=5" />
+          <div class="chat-text">
+            <div class="chat-top">
+              <h4>Sister</h4>
+              <span>Yesterday</span>
+            </div>
+            <p>Aaj dair se aaonga</p>
+          </div>
+        </div>
+
+        <div class="chat">
+          <img src="https://i.pravatar.cc/60?img=6" />
+          <div class="chat-text">
+            <div class="chat-top">
+              <h4>Muzammil (Classmate)</h4>
+              <span>Yesterday</span>
+            </div>
+            <p>Kl Class me aaogy?</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
 </html>
